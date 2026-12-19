@@ -141,6 +141,27 @@
       color: var(--text-primary);
       font-weight: 600;
     }
+    /* 대표 비주얼 배너 (아카이브 소개 바로 아래) */
+    .hero-banner-section {
+      margin-bottom: 1rem;
+    }
+    .hero-banner-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent-border);
+      padding: 0.75rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-banner-img {
+      width: 100%;
+      max-width: 640px;
+      height: auto;
+      display: block;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface-soft);
+    }
     /* 통합 6대 카테고리 카드 (상하 3칸씩 · 3열 x 2줄 그리드) */
     .theme-showcase-section {
       margin-bottom: 1rem;
@@ -2378,6 +2399,13 @@
         <p class="archive-intro-text">
           우주와 인공지능의 시대에도 돌봄의 현장은 여전히 낙상의 두려움과 낡은 관행 속에 머물러 있습니다. 어르신의 존엄과 돌보는 이의 안전을 지키는 답은 차가운 기계가 아니라, 어르신이 발을 딛고 살아가는 <strong>공간과 눈높이</strong>에 있습니다. 이곳은 현실의 제약이나 눈치를 잠시 내려놓고, 현장의 절실한 경험에서 나온 돌봄 혁신 구상과 매일의 요양 일기를 자유롭게 기록해 두는 개인 아카이브입니다.
         </p>
+      </div>
+    </section>
+
+    <!-- 2-1b. 대표 비주얼 배너 -->
+    <section id="hero-banner-section" aria-label="대표 비주얼 배너" class="hero-banner-section">
+      <div class="hero-banner-card">
+        <img src="./Gemini_Generated_Gif_aeb31aeade2e767c.gif" alt="낙상제로 · 돌봄 혁신 제안서 대표 이미지" class="hero-banner-img" width="640" height="360">
       </div>
     </section>
 
