@@ -12,3 +12,4 @@ GitHub 저장소의 **Settings → Pages**에서 배포 소스를 `Deploy from a
 
 - `index.html`: 메인 웹페이지 (`낙상제로_돌봄혁신제안서.html` 기반, 불필요한 외부 삽입 스크립트 제거 완료)
 - `.nojekyll`: GitHub Pages에서 정적 HTML을 그대로 서빙하기 위한 설정 파일
+(.) 
